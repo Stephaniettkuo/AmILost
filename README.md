@@ -54,6 +54,10 @@ worked out route answers by hand before the code ran, broke code on purpose to s
 - **Whole project:** our proposal was a song-to-rhythm-game app. After the proposal we switched to AmILost, with the
   instructor’s OK: as Think Lab course assistants we’re always asked where GDC rooms are, and more non-CS students
   (SDS and Informatics are joining CS in the School of Computing) now come to GDC events and get lost.
+- **Whole campus → GDC:** we first planned room-level directions for the whole UT campus. With a couple of weeks to
+  build and check it, we cut the scope to one building (GDC, all 7 floors) and spent the time on features that make it
+  useful there: Elevator only, "I'm lost" re-routing, and org events with directions to their rooms. Other buildings
+  are future work.
 - **Calendar source:** the UTCS iCal feed was dropped (only 4 of its 28 events listed a room); orgs now own their events
   (post by hand or import their calendar).
 - **Cut / not done:** no live location (the user picks where they start); floors 5–7 were drafted by the agent and are not yet
