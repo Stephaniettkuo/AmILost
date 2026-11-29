@@ -12,6 +12,52 @@ npx expo start      # run the app (w = browser, QR code = Expo Go on a phone)
 Maps, search, routes and arrows never need the internet or an account. Accounts, organizations and org
 events are an extra on top (Firebase).
 
+## Checks (from a fresh clone, no Firebase needed)
+
+```bash
+npm install
+npm test                                   # all unit tests
+npx jest src/routing.test.ts --verbose     # route tests: expected routes worked out by hand (docs/dijkstra.md)
+npx jest src/baseline.test.ts --verbose    # baseline: "fewest stops" routes on the same trips (output in docs/baseline.log)
+sh scripts/check-start.sh                  # route tests on the starting commit (fail) and on this one (pass); output in docs/check-start.log
+```
+
+Demo path: `npx expo start` → Home → Room 3.304 → Directions → Start → Next … → Arrived (starting from the main entrance; turn on
+Elevator only in Settings to see the elevator route).
+
+## Starting point and what we built
+
+- Starting point: tag `start` (commit 944f7cc): the Expo SDK 58 `blank-typescript` template with react-native-svg, web and Jest
+  added. No map, graph or routing. We wrote no code for this project before it. See everything we changed with
+  `git diff --stat start..main`.
+- Reused: Expo SDK 58, React Native 0.88.1, react-native-svg 15.16.0, react-native-safe-area-context 5.11, Firebase JS SDK 13.4,
+  jest-expo 58, Google Fonts (IM Fell English, Libre Franklin, Pinyon Script), UT's GDC floor plans, one CC BY 4.0 photo
+  (credited in Settings). Versions are in `package.json`.
+- Built by us (with agent help, see below):
+  - **Map data and editor**: the graph of rooms, hallways, stairs and elevators for floors 1–7 (`src/data/gdc.ts`), the in-app
+    editor that made it (`src/screens/EditorScreen.tsx`, `src/editGraph.ts`) and its data checks (`src/data/gdc.test.ts`).
+  - **Routing and directions**: Dijkstra with an Elevator-only option (`src/routing.ts`), turn-by-turn steps (`src/directions.ts`),
+    re-routing from a nearby place ("I'm lost", `src/lost.ts`).
+  - **Orgs and events**: accounts, organizations, invite and claim codes, events and calendar import on Firebase
+    (`src/orgs/`, `src/calendar/`, `firestore.rules`).
+  - The screens and the storybook look (`src/screens/`, `src/components/`, `src/theme.ts`).
+
+## How we used agents
+
+We used Claude as a coding agent. We made the decisions (what to build, the map-as-graph design, turn thresholds, the look) and
+checked its output: we reviewed every agent-drafted map point against the floor plans (floor 2: 6 of 106 points moved, 9 added),
+worked out route answers by hand before the code ran, broke code on purpose to see tests fail, and tested on a real iPhone.
+`NOTES.md` logs each decision, what the agent did, and what we checked.
+
+## Scope changes
+
+- **Whole project:** our proposal was a song-to-rhythm-game app. After the proposal we switched to AmILost, with the
+  instructor's OK, because [your reason in one line].
+- **Calendar source:** the UTCS iCal feed was dropped (only 4 of its 28 events listed a room); orgs now own their events
+  (post by hand or import their calendar).
+- **Cut / not done:** no live location (the user picks where they start); floors 5–7 were drafted by the agent and are not yet
+  reviewed by us; the security-rules tests are written but not run (they need Java 21). See `NOTES.md` → Limitations.
+
 ## Firebase: accounts, organizations, events
 
 What lives where (details in `docs/tasks/events.md` and the comments in `firestore.rules`):

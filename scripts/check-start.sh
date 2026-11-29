@@ -3,7 +3,7 @@
 # blank-typescript template, no map or routing) and against the current commit.
 # Expected: the starting commit fails (no src/routing.ts), the current one passes.
 # Usage, from the repo root:  sh scripts/check-start.sh | tee docs/check-start.log
-START=944f7cc
+START=$(git rev-parse --short --verify -q start || echo 944f7cc)   # the 'start' tag
 DIR=$(mktemp -d)
 git archive "$START" | tar -x -C "$DIR"
 ln -s "$PWD/node_modules" "$DIR/node_modules"
