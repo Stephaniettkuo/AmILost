@@ -50,7 +50,7 @@ Approved extra packages (install with `npx expo install`): `expo-font`, `@expo-g
 | `src/directions.ts` | Turns a `Route` into turn-by-turn steps (arrows + text). |
 | `src/lost.ts` | "I'm lost": `nearbyPlaces` (places near the current step) and `reroute` (new route from the place you pick). Tested by hand-worked cases. |
 | `src/types.ts` | Shared types: `MapNode`, `MapEdge`, `Floor`, `MapGraph`, `Route`. Change together, not alone. |
-| `src/data/gdc.ts` | All map data: nodes and edges for floors 1–3, plus `needsCheck` (agent guesses to review). |
+| `src/data/gdc.ts` | All map data: nodes and edges for floors 1–7, plus `needsCheck` (agent guesses to review). |
 | `src/data/floors.ts` | Floor list, image sizes, image files (`assets/gdc-1.png` …). |
 | `src/routing.ts` | `findRoute(graph, start, end, { avoidStairs })` — Dijkstra. Walkthrough in `docs/dijkstra.md`. |
 | `src/editGraph.ts` | Pure editing functions used by the editor (move, detach, attach, snap, add, remove, rename). |
@@ -129,7 +129,7 @@ easy to read: one main thing per screen, few decorations.
   - entrances / outdoor spots: from the name — `GDC-2-entrance-main`, `GDC-2-outdoor-patio`
 - `label` = what people see ("Front office"); `aliases` = extra search words.
 - Data checks in `src/data/gdc.test.ts`: unique ids, edges point to real nodes, no duplicate lines, ids fit their category, nodes inside their image, between-floor edges have a cost, and **no islands** (everything reachable).
-- Floors 1–3 have been reviewed by us. A few points are still listed in `needsCheck`.
+- Floors 1–7 have been reviewed by us (floors 5–7 by Cienna, 2026-11-18). `needsCheck` is empty.
 
 ## The map editor (Edit map)
 Modes: **Add** (kind + name, connects to nearest hallway), **Move** (hallway dots drag their lines; other dots leave their hallway and reconnect where dropped), **Reconnect** (move a dot onto a different line), **Delete** (a dot, or one line), **Edit** (category, name, other names, id). One **Undo** for every action. Edits live in memory; the user saves by copying the text box under the map over `src/data/gdc.ts`.

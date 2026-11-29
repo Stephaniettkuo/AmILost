@@ -60,8 +60,7 @@ worked out route answers by hand before the code ran, broke code on purpose to s
   are future work.
 - **Calendar source:** the UTCS iCal feed was dropped (only 4 of its 28 events listed a room); orgs now own their events
   (post by hand or import their calendar).
-- **Cut / not done:** no live location (the user picks where they start); floors 5–7 were drafted by the agent and are not yet
-  reviewed by us; the 34 security-rules tests pass on the emulator (`docs/rules-tests.log`) but the live project is not
+- **Cut / not done:** no live location (the user picks where they start); the 34 security-rules tests pass on the emulator (`docs/rules-tests.log`) but the live project is not
   re-checked automatically. See `NOTES.md` → Limitations.
 
 ## Firebase: accounts, organizations, events
