@@ -1,0 +1,24 @@
+  console.log
+    ┌─────────┬────────────────────────────────────┬───────────┬─────────────┬──────────┐
+    │ (index) │ trip                               │ findRoute │ fewestStops │ longerBy │
+    ├─────────┼────────────────────────────────────┼───────────┼─────────────┼──────────┤
+    │ 0       │ 'GDC-2-entrance-main -> GDC-2.702' │ 269       │ 269         │ 0        │
+    │ 1       │ 'GDC-2-entrance-main -> GDC-2.316' │ 797       │ 1458        │ 661      │
+    │ 2       │ 'GDC-2.402 -> GDC-2.504'           │ 367       │ 367         │ 0        │
+    │ 3       │ 'GDC-2.202 -> GDC-2.816'           │ 852       │ 852         │ 0        │
+    │ 4       │ 'GDC-2.316 -> GDC-3.304'           │ 330       │ 330         │ 0        │
+    │ 5       │ 'GDC-1.304 -> GDC-2.702'           │ 1001      │ 1001        │ 0        │
+    │ 6       │ 'GDC-1.702 -> GDC-1.304'           │ 1614      │ 1678        │ 63       │
+    └─────────┴────────────────────────────────────┴───────────┴─────────────┴──────────┘
+
+
+PASS src/baseline.test.ts
+  baseline: fewest stops vs findRoute
+    ✓ made-up map where the answer is known by hand: baseline takes the 25 line, findRoute the 20 way (2 ms)
+    ✓ GDC trips: findRoute is never longer than the baseline, and shorter on at least one (51 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        2.182 s
+Ran all test suites matching src/baseline.test.ts.
