@@ -52,7 +52,8 @@ worked out route answers by hand before the code ran, broke code on purpose to s
 ## Scope changes
 
 - **Whole project:** our proposal was a song-to-rhythm-game app. After the proposal we switched to AmILost, with the
-  instructor's OK, because [your reason in one line].
+  instructor’s OK: as Think Lab course assistants we’re always asked where GDC rooms are, and more non-CS students
+  (SDS and Informatics are joining CS in the School of Computing) now come to GDC events and get lost.
 - **Calendar source:** the UTCS iCal feed was dropped (only 4 of its 28 events listed a room); orgs now own their events
   (post by hand or import their calendar).
 - **Cut / not done:** no live location (the user picks where they start); floors 5–7 were drafted by the agent and are not yet

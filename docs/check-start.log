@@ -25,34 +25,34 @@ FAIL src/routing.test.ts
 Test Suites: 1 failed, 1 total
 Tests:       0 total
 Snapshots:   0 total
-Time:        0.761 s
+Time:        0.728 s
 Ran all test suites matching src/routing.test.ts.
 exit code: 1
 
-== current commit b3dac4a ==
-PASS src/routing.test.ts (14.644 s)
+== current commit 17e6e8f ==
+PASS src/routing.test.ts (13.498 s)
   small made-up maps (answers obvious by looking)
     ✓ takes the shorter total distance, even with more stops (1 ms)
     ✓ when the long-way-round is the only option, takes it (1 ms)
     ✓ start = destination is a route of one point
     ✓ no way there -> null
-    ✓ unknown point -> null
+    ✓ unknown point -> null (1 ms)
   GDC floor 2 (checked against the floor plan)
     ✓ main entrance -> 2.702 front office: down through the atrium
     ✓ main entrance -> 2.316: through 2.302 into the NW wing, around the west side (3 ms)
-    ✓ 2.402 -> 2.504: along the bottom hallway, then up the 2.500 hallway (cost by hand) (1 ms)
-    ✓ men's restroom 2.202 -> 2.816: past the east end of stairs 2.1S1, through the Atrium, down past 2.6E1, east (4 ms)
-    ✓ a route and its reverse are the same length (16 ms)
+    ✓ 2.402 -> 2.504: along the bottom hallway, then up the 2.500 hallway (cost by hand)
+    ✓ men's restroom 2.202 -> 2.816: past the east end of stairs 2.1S1, through the Atrium, down past 2.6E1, east (5 ms)
+    ✓ a route and its reverse are the same length (15 ms)
   between floors
     ✓ 2.316 -> 3.304: up the NW stairs (2.3S2 -> 3.3S2), right next to both rooms
     ✓ same trip, elevator only: no stairs between floors, takes an elevator instead (2 ms)
     ✓ 1.304 lecture hall -> 2.702: elevator 1.2E2 -> 2.2E2 beats the NW stairs (2 ms)
     ✓ floor 1's north and south blocks only connect through floor 2 (10 ms)
-    ✓ elevator-only never takes stairs, for every start/end pair of stairwells (13984 ms)
+    ✓ elevator-only never takes stairs, for every start/end pair of stairwells (13298 ms)
 
 Test Suites: 1 passed, 1 total
 Tests:       15 passed, 15 total
 Snapshots:   0 total
-Time:        14.693 s
+Time:        13.546 s, estimated 15 s
 Ran all test suites matching src/routing.test.ts.
 exit code: 0
