@@ -67,7 +67,7 @@ Format: symptom · how we narrowed it down · fix · how we checked it
 
 ## Who did what
 - Stephanie:
-- Cienna:
+- Cienna: floors 4–7 review (floor 4: abfc8c7, see "Floor 4 draft review"; floors 5–7: 0cb94e7, 16e3516, 3bd436b, see "Floors 5–7 review") and the editor fix for floor links (7947d7b); the white storybook redesign and art direction (66d2b68); iPhone testing, which found the Directions crash and layout bugs, fixed in 9097071; the atrium and entrance photos. Together with Stephanie: the map-as-graph design, the floor 2 review (d5309b2 → 02684d7) and the demo
 
 ## Reused code and libraries
 - Expo SDK 58 (`blank-typescript` template), react-native-svg 15.16.0, jest-expo 58
