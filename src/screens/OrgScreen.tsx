@@ -65,7 +65,7 @@ export default function OrgScreen({ orgId, uid, graph, onBack, onSignIn, onAdmin
   if (org === null) return <Screen title="Organization" onBack={onBack}><Text style={styles.small}>{message ?? "We couldn't find that organization."}</Text></Screen>;
 
   return (
-    <Screen title="Organization" onBack={onBack}>
+    <Screen title="Organization" onBack={onBack} decor>
       <Text style={styles.name}>{org.name}</Text>
       <View style={styles.row}>
         {org.isPrivate && <Chip label="Private" small />}

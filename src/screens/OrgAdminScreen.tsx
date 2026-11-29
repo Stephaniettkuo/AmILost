@@ -3,6 +3,8 @@ import { useCallback, useEffect, useState } from 'react';
 import { ActivityIndicator, StyleSheet, Switch, TextInput, View } from 'react-native';
 import Card from '../components/Card';
 import Chip from '../components/Chip';
+import Picture from '../components/Picture';
+import { art } from '../art';
 import EventCard from '../components/EventCard';
 import Screen from '../components/Screen';
 import StampButton from '../components/StampButton';
@@ -53,12 +55,19 @@ export default function OrgAdminScreen({ org, graph, onBack, onChanged, onPostEv
   }
 
   return (
-    <Screen title="Admin tools" onBack={onBack}>
-      <Text style={styles.name}>{org.name}</Text>
+    <Screen title="Admin tools" onBack={onBack} decor>
+      <View style={styles.nameRow}>
+        <View style={styles.flex}>
+          <Text style={styles.script}>officer’s desk</Text>
+          <Text style={styles.name}>{org.name}</Text>
+          <View style={styles.rule} />
+        </View>
+        <Picture source={art.seal} style={styles.seal} />
+      </View>
       <View style={styles.messageSlot}>{!!message && <Text style={styles.message} accessibilityRole="alert">{message}</Text>}</View>
 
       <Card style={styles.card}>
-        <Text style={styles.heading}>About</Text>
+        <View><Text style={styles.heading}>About</Text><View style={styles.headingRule} /></View>
         <TextInput
           value={description} onChangeText={setDescription} multiline placeholder="What is your organization about?"
           placeholderTextColor={colors.fadedInk} accessibilityLabel="Description" style={[styles.input, styles.multiline]}
@@ -78,7 +87,7 @@ export default function OrgAdminScreen({ org, graph, onBack, onChanged, onPostEv
       </Card>
 
       <Card style={styles.card}>
-        <Text style={styles.heading}>Invite codes</Text>
+        <View><Text style={styles.heading}>Invite codes</Text><View style={styles.headingRule} /></View>
         <Text style={styles.small}>Give a code to someone you want to let into a private org.</Text>
         {codes.length === 0 && <Text style={styles.small}>No codes yet.</Text>}
         {codes.map((code) => (
@@ -92,7 +101,7 @@ export default function OrgAdminScreen({ org, graph, onBack, onChanged, onPostEv
       </Card>
 
       <Card style={styles.card}>
-        <Text style={styles.heading}>Events</Text>
+        <View><Text style={styles.heading}>Events</Text><View style={styles.headingRule} /></View>
         <StampButton label="Post event" onPress={() => onPostEvent(null)} />
         <StampButton label="Import calendar" variant="secondary" onPress={onImport} />
       </Card>
@@ -119,8 +128,13 @@ export default function OrgAdminScreen({ org, graph, onBack, onChanged, onPostEv
 }
 
 const styles = StyleSheet.create({
+  nameRow: { flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  script: { fontFamily: fonts.script, fontSize: 28, lineHeight: 36, color: colors.rustDark },
+  rule: { width: 120, height: 2, backgroundColor: colors.orange, marginTop: 6 },
+  seal: { width: 76, height: 76 },
+  headingRule: { width: 48, height: 2, backgroundColor: colors.orange, marginTop: 4 },
   name: { fontFamily: fonts.title, fontSize: 28, color: colors.ink },
-  card: { gap: spacing.md },
+  card: { gap: spacing.md, borderTopWidth: 4, borderTopColor: colors.orange },
   heading: { fontFamily: fonts.title, fontSize: 24, color: colors.ink },
   label: { fontFamily: fonts.bodyBold, fontSize: 17, color: colors.ink },
   small: { fontFamily: fonts.body, fontSize: 15, lineHeight: 22, color: colors.fadedInk },

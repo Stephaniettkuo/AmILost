@@ -10,6 +10,7 @@ import { art } from '../art';
 import { useEdges } from '../safeArea';
 import { MAX_WIDTH, colors, fonts, minTouch, spacing } from '../theme';
 import Torn from './Torn';
+import Decor from './Decor';
 
 export function Page({ children }: { children: ReactNode }) {
   return (
@@ -44,12 +45,14 @@ export function Header({ title, onBack }: { title?: string; onBack?: () => void 
 type Props = {
   children: ReactNode; title?: string; onBack?: () => void;
   refresh?: { refreshing: boolean; onRefresh: () => void };   // pull down to refresh (phones)
+  decor?: boolean;   // faint painted art behind the content (on by default; false for a plain page)
 };
 
-export default function Screen({ children, title, onBack, refresh }: Props) {
+export default function Screen({ children, title, onBack, refresh, decor = true }: Props) {
   const { bottom } = useEdges();
   return (
     <Page>
+      {decor && <Decor />}
       <Header title={title} onBack={onBack} />
       <ScrollView
         contentContainerStyle={[styles.content, { paddingBottom: bottom + 12 }]}

@@ -171,12 +171,16 @@ export default function HomeScreen({ graph, fromId, onChooseTo, onChangeFrom, on
             <View style={styles.handleBar} />
           </Pressable>
           <View style={styles.fromRow}>
-            <Text style={styles.from} numberOfLines={1}>From <Text style={styles.bold}>{from ? placeTitle(from) : 'choose a start'}</Text></Text>
+            <Picture source={art.you} style={styles.fromIcon} />
+            <View style={styles.flex}>
+              <Text style={styles.fromLabel}>Starting from</Text>
+              <Text style={styles.from} numberOfLines={1} adjustsFontSizeToFit>{from ? placeTitle(from) : 'Choose a start'}</Text>
+            </View>
             <Pressable
               accessibilityRole="button" accessibilityLabel={picking ? 'Cancel changing the start' : 'Change the start'}
               onPress={() => { setPicking(!picking); setQuery(''); setOpen(!picking); closeMap(); }} style={styles.change}
             >
-              <Text style={styles.link}>{picking ? 'Cancel' : 'Change'}</Text>
+              <View style={styles.changePill}><Text style={styles.changeText}>{picking ? 'Cancel' : 'Change'}</Text></View>
             </Pressable>
           </View>
           <View style={styles.headingRow}>
@@ -242,12 +246,18 @@ const styles = StyleSheet.create({
   sheetPaper: { flex: 1, paddingHorizontal: 20 },
   handle: { height: 32, alignItems: 'center', justifyContent: 'center' },
   handleBar: { width: 44, height: 3, backgroundColor: colors.fadedInk },
-  fromRow: { flexDirection: 'row', alignItems: 'center', borderBottomWidth: 1, borderColor: colors.line },
-  from: { flex: 1, fontFamily: fonts.body, fontSize: 16, color: colors.ink },
-  bold: { fontFamily: fonts.bodyBold },
+  fromRow: {
+    flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 62, paddingLeft: 10, paddingRight: 8,
+    backgroundColor: colors.wash, borderWidth: 1.5, borderColor: colors.orange, borderRadius: 14,
+  },
+  fromIcon: { width: 34, height: 34 },
+  fromLabel: { fontFamily: fonts.bodyBold, fontSize: 12, letterSpacing: 1.5, textTransform: 'uppercase', color: colors.rustDark },
+  from: { fontFamily: fonts.title, fontSize: 22, lineHeight: 27, color: colors.ink },
   change: { minHeight: minTouch, minWidth: minTouch, justifyContent: 'center', alignItems: 'flex-end' },
+  changePill: { height: 36, paddingHorizontal: 14, borderRadius: 18, backgroundColor: colors.orange, justifyContent: 'center' },
+  changeText: { fontFamily: fonts.bodyBold, fontSize: 15, color: colors.paper },
   link: { fontFamily: fonts.bodyBold, fontSize: 15, color: colors.rustDark },
-  headingRow: { height: 72, flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  headingRow: { height: 64, flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   heading: { fontFamily: fonts.title, fontSize: 27, color: colors.ink },
   rule: { width: 150, height: 2, backgroundColor: colors.orange, marginTop: 4 },
   guide: { width: 88, height: 70 },
