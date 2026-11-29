@@ -1,5 +1,5 @@
 // Tests for firestore.rules. They need the Firestore emulator, so they are NOT part of `npm test`:
-//   npm run test:rules        (starts the emulator, runs these, stops it; needs Java 11+ and firebase-tools)
+//   npm run test:rules        (starts the emulator, runs these, stops it; needs Java 21+ and firebase-tools)
 // The expected answers come from reading firestore.rules (the comments say which rule), not from running it.
 import { afterAll, beforeAll, beforeEach, describe, test } from '@jest/globals';
 import {

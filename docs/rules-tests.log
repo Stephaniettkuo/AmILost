@@ -1,0 +1,408 @@
+
+> amilost@1.0.0 test:rules
+> firebase emulators:exec --only firestore --project amilost-rules-test "jest --config jest.rules.config.js"
+
+i  emulators: Starting emulators: firestore
+i  firestore: Firestore Emulator logging to firestore-debug.log
+✔  firestore: Firestore Emulator was started in standard edition.
+✔  firestore: Firestore Emulator UI websocket is running on 9150.
+i  Running script: jest --config jest.rules.config.js
+  console.warn
+    [2026-11-29T23:19:15.674Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db04f error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L41, false for 'update' @ L61
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:15.723Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db051 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L41, false for 'update' @ L61
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:15.766Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db053 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L41:26 for 'create' @ L41, false for 'update' @ L61, Property inviteCode is undefined on object. for 'create' @ L41
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:15.808Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db055 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L41:26 for 'create' @ L41, false for 'update' @ L61, false for 'create' @ L41
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:15.890Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db059 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L41, false for 'update' @ L61
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:15.930Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db05b error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    Property claimCode is undefined on object. for 'create' @ L41, false for 'update' @ L61, Property claimCode is undefined on object. for 'create' @ L41
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:15.945Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db05c error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L41:26 for 'create' @ L41, false for 'update' @ L61, false for 'create' @ L41
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.027Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db060 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L41:26 for 'create' @ L41, false for 'update' @ L61, false for 'create' @ L41
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.067Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db062 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'update' @ L61
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.117Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db065 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L62:26 for 'delete' @ L62, false for 'delete' @ L62
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.230Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db06c error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L70:26 for 'create' @ L70, evaluation error at L72:26 for 'update' @ L72, false for 'create' @ L70
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.237Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db06d error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L72:26 for 'update' @ L72, false for 'update' @ L72
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.242Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db06e error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L74:26 for 'delete' @ L74, false for 'delete' @ L74
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.283Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db070 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L70:26 for 'create' @ L70, evaluation error at L72:26 for 'update' @ L72, false for 'create' @ L70
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.367Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db074 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L70, evaluation error at L72:26 for 'update' @ L72, false for 'create' @ L70
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.374Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db075 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L70, evaluation error at L72:26 for 'update' @ L72, false for 'update' @ L72
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.412Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db077 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L70:26 for 'create' @ L70, evaluation error at L72:26 for 'update' @ L72, false for 'create' @ L70
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.489Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db07c error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L70, false for 'update' @ L72
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.495Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db07d error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L70, false for 'update' @ L72
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.499Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db07e error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L70, false for 'update' @ L72
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.503Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db07f error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L70, false for 'update' @ L72
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.508Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db080 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L70, false for 'update' @ L72
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.619Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db086 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L34
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.631Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db087 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L34:24 for 'update' @ L34, false for 'update' @ L34
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.667Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db089 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L33, evaluation error at L34:24 for 'update' @ L34, false for 'create' @ L33
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.679Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db08a error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'delete' @ L33
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.760Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db090 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L82, false for 'update' @ L82
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.868Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db098 error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    evaluation error at L78:31 for 'create' @ L78, evaluation error at L78:31 for 'update' @ L78, false for 'create' @ L78
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+  console.warn
+    [2026-11-29T23:19:16.939Z]  @firebase/firestore: Firestore (13.4.0): GrpcConnection RPC 'Write' stream 0x205db09d error. Code: 7 Message: 7 PERMISSION_DENIED: 
+    false for 'create' @ L27, false for 'update' @ L27
+
+      at Logger.defaultLogHandler [as _logHandler] (node_modules/@firebase/logger/src/logger.ts:110:57)
+      at Logger.warn (node_modules/@firebase/logger/src/logger.ts:201:10)
+      at logWarn (node_modules/@firebase/firestore/src/util/log.ts:69:15)
+      at ClientDuplexStreamImpl.<anonymous> (node_modules/@firebase/firestore/src/platform/node/grpc_connection.ts:337:9)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client.ts:705:18)
+      at Object.onReceiveStatus (node_modules/@grpc/grpc-js/src/client-interceptors.ts:419:48)
+      at node_modules/@grpc/grpc-js/src/resolving-call.ts:132:24
+
+PASS src/rules/firestore.rules.test.ts
+  reading events
+    ✓ signed-out can read a public event (247 ms)
+    ✓ signed-out can list public events (asking only for public ones) (90 ms)
+    ✓ signed-out cannot read a members-only event (51 ms)
+    ✓ rules are not filters: signed-out asking for ALL events (members-only included) is refused (43 ms)
+    ✓ a signed-in non-member cannot read a members-only event (63 ms)
+    ✓ a member can read members-only events (60 ms)
+    ✓ anyone can read an org (so students can find private orgs) (41 ms)
+  joining
+    ✓ anyone signed in can join a PUBLIC org as a member (42 ms)
+    ✓ signed-out cannot join (54 ms)
+    ✓ you cannot add somebody else (41 ms)
+    ✓ cannot join a PRIVATE org with no invite code (43 ms)
+    ✓ cannot join a private org with a code that does not exist (42 ms)
+    ✓ CAN join a private org with a valid invite code (42 ms)
+    ✓ a valid invite code cannot be used to become admin (40 ms)
+    ✓ cannot make yourself admin without a claim code (even in a public org) (55 ms)
+    ✓ CAN become admin with a valid claim code (41 ms)
+    ✓ a claim code of another org does not work (40 ms)
+    ✓ a member cannot change their own role (40 ms)
+    ✓ you can leave; others cannot remove you unless they are admin (62 ms)
+    ✓ you can read your own member document, not somebody else's (unless admin) (61 ms)
+  posting events
+    ✓ a plain member cannot create, edit or delete events (52 ms)
+    ✓ a non-member cannot either (40 ms)
+    ✓ an admin can create, edit and delete events (46 ms)
+    ✓ createdBy must be the admin who posts it, and cannot be changed later (46 ms)
+    ✓ PRIVATE org: an admin cannot post a PUBLIC event, but can post a members-only one (43 ms)
+    ✓ making an event of a private org members-only (what "make private" does) is allowed (36 ms)
+    ✓ event checks: empty title, end before start, bad visibility, unknown field are all refused (55 ms)
+    ✓ an imported event (source import, with importUid and updatedAt) is allowed (34 ms)
+  org details and codes
+    ✓ an admin can change the description, private switch, calendar link and claimed flag (42 ms)
+    ✓ an admin cannot rename an org; a member cannot change anything (47 ms)
+    ✓ nobody can create or delete an org from the app (47 ms)
+    ✓ nobody can read claim codes (not even an admin), or write them (81 ms)
+    ✓ only admins can read or write invite codes (109 ms)
+  user profiles
+    ✓ you can read and write only your own profile (84 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       34 passed, 34 total
+Snapshots:   0 total
+Time:        2.848 s, estimated 3 s
+Ran all test suites.
+✔  Script exited successfully (code 0)
+i  emulators: Shutting down emulators.
+i  firestore: Stopping Firestore Emulator
+i  hub: Stopping emulator hub
+i  logging: Stopping Logging Emulator

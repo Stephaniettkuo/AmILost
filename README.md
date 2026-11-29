@@ -61,7 +61,8 @@ worked out route answers by hand before the code ran, broke code on purpose to s
 - **Calendar source:** the UTCS iCal feed was dropped (only 4 of its 28 events listed a room); orgs now own their events
   (post by hand or import their calendar).
 - **Cut / not done:** no live location (the user picks where they start); floors 5–7 were drafted by the agent and are not yet
-  reviewed by us; the security-rules tests are written but not run (they need Java 21). See `NOTES.md` → Limitations.
+  reviewed by us; the 34 security-rules tests pass on the emulator (`docs/rules-tests.log`) but the live project is not
+  re-checked automatically. See `NOTES.md` → Limitations.
 
 ## Firebase: accounts, organizations, events
 
@@ -85,7 +86,7 @@ on in the Firebase console → Authentication.)
 
 ### Run it with no live project (the emulator)
 
-Needs **Java 21 or newer** (`brew install openjdk@21`). `firebase-tools` and `firebase-admin` come with `npm install`.
+Needs **Java 21 or newer** (e.g. the Temurin 21 installer from adoptium.net, or `brew install openjdk@21`). `firebase-tools` and `firebase-admin` come with `npm install`.
 
 ```bash
 npm run emulators                                   # Auth + Firestore emulators, then fills them with demo data
