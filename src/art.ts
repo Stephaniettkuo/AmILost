@@ -2,7 +2,11 @@
 export const art = {
   horns: require('../assets/kit/horns.png'),
   guide: require('../assets/kit/guide.png'),       // longhorn reading a map
-  calf: require('../assets/kit/calf.png'),         // lost calf: nothing found
+  calf: require('../assets/kit/calf.png'),
+  sealed: require('../assets/kit/sealed.png'),     // longhorn with a wax seal: sign in
+  late: require('../assets/kit/late.png'),         // longhorn with a pocket watch: no events
+  carrier: require('../assets/kit/carrier.png'),   // longhorn carrying letters: import calendar
+  stamp: require('../assets/kit/stamp.png'),       // longhorn postage stamp: post event         // lost calf: nothing found
   cheer: require('../assets/kit/cheer.png'),       // celebrating longhorn: arrived
   seal: require('../assets/kit/seal.png'),
   button: require('../assets/kit/button.png'),

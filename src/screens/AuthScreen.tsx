@@ -5,6 +5,8 @@ import { ActivityIndicator, StyleSheet, View } from 'react-native';
 import Card from '../components/Card';
 import Chip from '../components/Chip';
 import Screen from '../components/Screen';
+import Picture from '../components/Picture';
+import { art } from '../art';
 import StampButton from '../components/StampButton';
 import Text from '../components/Text';
 import TextField from '../components/TextField';
@@ -46,6 +48,7 @@ export default function AuthScreen({ onBack, onDone }: Props) {
 
   return (
     <Screen onBack={onBack} title={creating ? 'Create account' : 'Sign in'}>
+      <Picture source={art.sealed} style={styles.hero} resizeMode="contain" />
       <View style={styles.row}>
         <Chip label="Sign in" selected={!creating} onPress={() => pick(false)} />
         <Chip label="Create account" selected={creating} onPress={() => pick(true)} />
@@ -82,6 +85,7 @@ export default function AuthScreen({ onBack, onDone }: Props) {
 }
 
 const styles = StyleSheet.create({
+  hero: { width: 150, height: 110, alignSelf: 'center' },
   row: { flexDirection: 'row', gap: spacing.sm },
   form: { gap: spacing.md },
   messageSlot: { minHeight: 46, justifyContent: 'center' },

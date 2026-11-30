@@ -66,13 +66,14 @@ Format: symptom · how we narrowed it down · fix · how we checked it
 - 2026-11-08 · Tracing mode on web recorded taps as `x: NaN, y: NaN` and drew no dots · scripted browser test clicked known image pixels (1000,500) and logged the output; `nativeEvent.locationX` was undefined, so the bug was in reading the tap, not in the scale math · `Pressable onPress` on web is a click event with no location; switched to the responder handlers (`onStartShouldSetResponder` + `onResponderRelease`), which report `locationX/Y` on web and phone · same test now logs (1000,500) and (1799,439) for clicks at (1000,500) and (1800,440); off by ≤1 px from rounding. Agent (Claude) wrote the first version, caught it in its own browser test, and fixed it
 
 ## Who did what
-- Stephanie:
+- Stephanie: floors 1–3 map data and the map editor (d5309b2, 4535e56); specs and hand-worked tests for routing (72564cf), turn-by-turn directions (d5e6da4) and "I'm lost" (81fd11d); the screens and watercolor theme (af84416, 8f2dd81); org accounts and events: Firebase sign-in, security rules, invite and claim codes, calendar import (fd045a9, 794a67b, a0deaea, 48e9291); the evaluation checks: fewest-stops baseline (5ae360f), start-commit check (d0f801f, e7315be), rules tests run 34/34 on the emulator (c6eda28); the README and slides. Together with Cienna: the map-as-graph design, the floor 2 review (d5309b2 → 02684d7) and the demo
 - Cienna: floors 4–7 review (floor 4: abfc8c7, see "Floor 4 draft review"; floors 5–7: 0cb94e7, 16e3516, 3bd436b, see "Floors 5–7 review") and the editor fix for floor links (7947d7b); the white storybook redesign and art direction (66d2b68); iPhone testing, which found the Directions crash and layout bugs, fixed in 9097071; the atrium and entrance photos. Together with Stephanie: the map-as-graph design, the floor 2 review (d5309b2 → 02684d7) and the demo
 
 ## Reused code and libraries
 - Expo SDK 58 (`blank-typescript` template), react-native-svg 15.16.0, jest-expo 58
 - react-native-safe-area-context 5.11; fonts IM Fell English, Libre Franklin, Pinyon Script (`@expo-google-fonts`)
 - Painted art in `assets/kit/`: cut from our team's "Campus Wayfinder — Old-World Asset Kit" PDF (made in a Claude chat); arrows drawn by the agent with the kit's paint
+- `assets/kit/sealed.png`, `late.png`, `carrier.png`, `stamp.png`: from our "Twenty More Longhorns" watercolor set (originals in `assets/longhorns-20/`, not committed), cropped and shrunk to 480 px. Used on Sign in, Find events (when empty), Import calendar and Post event
 - `assets/photos/gdc-corner.jpg`: Ajay Suresh, Wikimedia Commons, CC BY 4.0 (credited in Settings). `gdc-atrium.jpg`, `gdc-entrance.jpg`: added by Cienna, who confirmed we have permission
 
 ## Floor 2 draft review

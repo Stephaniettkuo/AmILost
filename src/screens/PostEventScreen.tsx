@@ -4,6 +4,8 @@ import { useState } from 'react';
 import { StyleSheet, TextInput, View } from 'react-native';
 import Chip from '../components/Chip';
 import Screen from '../components/Screen';
+import Picture from '../components/Picture';
+import { art } from '../art';
 import StampButton from '../components/StampButton';
 import Text from '../components/Text';
 import TextField from '../components/TextField';
@@ -55,6 +57,7 @@ export default function PostEventScreen({ org, uid, graph, editing, onBack, onDo
 
   return (
     <Screen title={editing ? 'Edit event' : 'Post event'} onBack={onBack}>
+      <Picture source={art.stamp} style={styles.hero} resizeMode="contain" />
       <TextField label="Title" value={form.title} onChangeText={(title) => set({ title })} maxLength={80} />
       <View style={styles.field}>
         <Text style={styles.label}>Description (optional)</Text>
@@ -120,6 +123,7 @@ export default function PostEventScreen({ org, uid, graph, editing, onBack, onDo
 }
 
 const styles = StyleSheet.create({
+  hero: { width: 150, height: 110, alignSelf: 'center' },
   field: { gap: spacing.xs },
   label: { fontFamily: fonts.label, fontSize: 15, color: colors.fadedInk },
   value: { fontFamily: fonts.bodyBold, fontSize: 18, color: colors.ink, flex: 1, textAlign: 'center' },

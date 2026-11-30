@@ -3,6 +3,8 @@ import { useState } from 'react';
 import { StyleSheet, View } from 'react-native';
 import Card from '../components/Card';
 import Screen from '../components/Screen';
+import Picture from '../components/Picture';
+import { art } from '../art';
 import StampButton from '../components/StampButton';
 import Text from '../components/Text';
 import TextField from '../components/TextField';
@@ -57,6 +59,7 @@ export default function ImportScreen({ org, uid, graph, onBack, onDone }: Props)
 
   return (
     <Screen title="Import calendar" onBack={onBack}>
+      <Picture source={art.carrier} style={styles.hero} resizeMode="contain" />
       <Text style={styles.small}>
         Imports events from the last 30 days and the next year. Importing again updates events instead of adding copies.
       </Text>
@@ -81,6 +84,7 @@ export default function ImportScreen({ org, uid, graph, onBack, onDone }: Props)
 }
 
 const styles = StyleSheet.create({
+  hero: { width: 150, height: 110, alignSelf: 'center' },
   small: { fontFamily: fonts.body, fontSize: 15, lineHeight: 22, color: colors.fadedInk },
   card: { gap: spacing.sm },
   heading: { fontFamily: fonts.title, fontSize: 24, color: colors.ink },

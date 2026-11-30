@@ -249,6 +249,7 @@ const styles = StyleSheet.create({
   fromRow: {
     flexDirection: 'row', alignItems: 'center', gap: 10, minHeight: 62, paddingLeft: 10, paddingRight: 8,
     backgroundColor: colors.wash, borderWidth: 1.5, borderColor: colors.orange, borderRadius: 14,
+    marginBottom: 12, // room between the box and the heading's longhorn
   },
   fromIcon: { width: 34, height: 34 },
   fromLabel: { fontFamily: fonts.bodyBold, fontSize: 12, letterSpacing: 1.5, textTransform: 'uppercase', color: colors.rustDark },
@@ -257,7 +258,7 @@ const styles = StyleSheet.create({
   changePill: { height: 36, paddingHorizontal: 14, borderRadius: 18, backgroundColor: colors.orange, justifyContent: 'center' },
   changeText: { fontFamily: fonts.bodyBold, fontSize: 15, color: colors.paper },
   link: { fontFamily: fonts.bodyBold, fontSize: 15, color: colors.rustDark },
-  headingRow: { height: 64, flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
+  headingRow: { height: 72, flexDirection: 'row', alignItems: 'center', gap: spacing.sm },
   heading: { fontFamily: fonts.title, fontSize: 27, color: colors.ink },
   rule: { width: 150, height: 2, backgroundColor: colors.orange, marginTop: 4 },
   guide: { width: 88, height: 70 },

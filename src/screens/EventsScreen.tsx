@@ -4,6 +4,8 @@ import { Pressable, StyleSheet, TextInput, View } from 'react-native';
 import Chip from '../components/Chip';
 import EventCard from '../components/EventCard';
 import Screen from '../components/Screen';
+import Picture from '../components/Picture';
+import { art } from '../art';
 import StampButton from '../components/StampButton';
 import Text from '../components/Text';
 import { Item, Range, forOrgs, groupByDay, inRange, rangeLabel, search, shiftDate } from '../calendar/events';
@@ -93,6 +95,7 @@ export default function EventsScreen({ items, graph, myOrgIds, signedIn, view, o
           {day.items.map((item) => <EventCard key={item.id} item={item} graph={graph} onPress={() => onOpen(item)} />)}
         </View>
       ))}
+      {days.length === 0 && !problem && loaded && <Picture source={art.late} style={styles.hero} resizeMode="contain" />}
       {days.length === 0 && !problem && <Text style={styles.empty}>{loaded ? empty : 'Loading…'}</Text>}
 
       {!!problem && <Text style={styles.source} accessibilityRole="alert">{problem}</Text>}
@@ -102,6 +105,7 @@ export default function EventsScreen({ items, graph, myOrgIds, signedIn, view, o
 }
 
 const styles = StyleSheet.create({
+  hero: { width: 150, height: 110, alignSelf: 'center' },
   input: {
     minHeight: minTouch, paddingHorizontal: spacing.md, borderWidth: 1, borderColor: colors.line, borderRadius: 10,
     fontFamily: fonts.body, fontSize: 17, color: colors.ink, backgroundColor: colors.paper,
